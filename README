@@ -1,0 +1,46 @@
+
+
+A C++ project implementing core **numerical analysis algorithms** to solve mathematical problems using **iterative** and **approximation techniques**. Designed for accuracy, efficiency, and educational purposes.
+
+---
+
+
+### 🔹 Root-Finding Methods
+- Implemented **Bisection**, **Newton-Raphson**, and **Secant** methods.  
+- Find function zeros with high precision.
+
+### 🔹 Interpolation & Approximation
+- Developed **Lagrange** and **Newton divided differences** techniques.  
+- Estimate unknown function values from discrete data.
+
+### 🔹 Numerical Calculus
+- Applied **Trapezoidal Rule** and **Simpson’s Rule** for integration.  
+- Implemented numerical differentiation for derivative approximations.
+
+### 🔹 Error Analysis & Optimization
+- Performed **convergence checks** for iterative methods.  
+- Integrated **error analysis** to ensure computational efficiency and reliability.
+
+### 🔹 Academic Best Practices
+- Fully tested and validated in an academic setting.  
+- Adheres to best practices in **numerical computing** and **algorithm design**.
+
+---
+
+- **Language:** C++  
+- **Techniques:** Iterative methods, approximation, interpolation, numerical integration & differentiation  
+- **Focus:** Accuracy, efficiency, and robustness
+
+---
+
+
+
+```cpp
+#include <iostream>
+#include "root_finding.h" // Example header
+
+int main() {
+    double root = newtonRaphson([](double x){ return x*x - 2; }, 1.0, 1e-6);
+    std::cout << "Root of x^2 - 2: " << root << std::endl;
+    return 0;
+}
