@@ -1,9 +1,10 @@
-
+# 🧮 Numerical Analysis Algorithms in C++
 
 A C++ project implementing core **numerical analysis algorithms** to solve mathematical problems using **iterative** and **approximation techniques**. Designed for accuracy, efficiency, and educational purposes.
 
 ---
 
+## 🚀 Features
 
 ### 🔹 Root-Finding Methods
 - Implemented **Bisection**, **Newton-Raphson**, and **Secant** methods.  
@@ -27,13 +28,15 @@ A C++ project implementing core **numerical analysis algorithms** to solve mathe
 
 ---
 
+## 💻 Technologies
+
 - **Language:** C++  
 - **Techniques:** Iterative methods, approximation, interpolation, numerical integration & differentiation  
 - **Focus:** Accuracy, efficiency, and robustness
 
 ---
 
-
+## 📈 Example Usage
 
 ```cpp
 #include <iostream>
